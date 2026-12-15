@@ -1,0 +1,119 @@
+# yaml-language-server: $schema=https://namios.dev/schema/user.json
+packages:
+  - libhandy
+  - libcanberra-gtk3
+  - flatpak
+  - aur:ttf-times-new-roman
+  - git
+  - uv
+  - docker
+  - kind
+  - yq
+  - rustc
+  - cargo
+  - kubectl
+  - kubernetes-helm
+  - k9s
+  - brave
+  - spotify
+  - terminator
+  - vscode
+  - neovim
+  - vim
+  - claude-code
+  - ffmpeg
+  - htop
+  - bat
+  - ripgrep
+  - nextcloud-client
+  - libreoffice
+  - nerd-fonts.jetbrains-mono
+  - vlc
+  - zsh:
+      login-shell: true
+  - oh-my-zsh
+  - zsh-autosuggestions
+  - zsh-syntax-highlighting
+  - zsh-completions
+  - zsh-powerlevel10k
+  - flathub:com.stremio.Stremio
+
+shell:
+  zsh: |
+    # --------------------------------------------------------
+    # Oh My Zsh
+    # --------------------------------------------------------
+
+    # Powerlevel10k
+    source "$(nami_share zsh-powerlevel10k/powerlevel10k.zsh-theme)"
+
+    export ZSH="$(nami_share oh-my-zsh)"
+
+    plugins=(
+        git
+        docker
+        helm
+        kubectl
+        sudo
+        command-not-found
+      )
+
+    source "$ZSH/oh-my-zsh.sh"
+
+
+    # --------------------------------------------------------
+    # Zsh completions
+    # --------------------------------------------------------
+
+    fpath=("$(nami_share zsh/site-functions)" $fpath)
+
+    autoload -Uz compinit
+    compinit
+
+
+    # --------------------------------------------------------
+    # Autosuggestions
+    # --------------------------------------------------------
+
+    source "$(nami_share zsh-autosuggestions/zsh-autosuggestions.zsh)"
+
+
+    # --------------------------------------------------------
+    # Syntax highlighting
+    # --------------------------------------------------------
+
+    source "$(nami_share zsh-syntax-highlighting/zsh-syntax-highlighting.zsh)"
+
+
+    # --------------------------------------------------------
+    # History
+    # --------------------------------------------------------
+
+    HISTSIZE=50000
+    SAVEHIST=50000
+
+    setopt HIST_IGNORE_ALL_DUPS
+    setopt HIST_SAVE_NO_DUPS
+    setopt HIST_FIND_NO_DUPS
+    setopt SHARE_HISTORY
+
+
+    # --------------------------------------------------------
+    # Completion behavior
+    # --------------------------------------------------------
+
+    setopt AUTO_MENU
+    setopt COMPLETE_IN_WORD
+    setopt ALWAYS_TO_END
+
+env:
+  EDITOR: nvim
+  VISUAL: code --wait
+  # Required for terminator
+  GI_TYPELIB_PATH: "$HOME/.local/state/nami/profile/lib/girepository-1.0"
+  LD_LIBRARY_PATH: "$HOME/.local/state/nami/profile/lib:$LD_LIBRARY_PATH"
+  GTK_PATH: "$HOME/.local/state/nami/profile/lib/gtk-3.0"
+  # To make app discovery for apps installed through flathub
+  XDG_DATA_DIRS: "$XDG_DATA_DIRS:$HOME/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share"
+
+files: {}

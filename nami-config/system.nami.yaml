@@ -1,0 +1,4 @@
+# The system's apps, for everyone who uses this computer. Admins can change this file;
+# `sudo nami apply` makes the computer match. Each person's own settings are in their user.nami.yaml.
+packages:
+  - /etc/nami-config/marley-ThinkPad-T14-Gen-4/packages/nami-gui

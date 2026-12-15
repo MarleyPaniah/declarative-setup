@@ -1,0 +1,271 @@
+{
+  "version": 1,
+  "system": "x86_64-linux",
+  "catalog": {
+    "channel": "nixos-unstable",
+    "release": "a349d4b3ce42",
+    "sha256": "f791a1a1a84d986e0aeecad573d2ca6f3e1d6f056952bc59a420002e10d67bd4"
+  },
+  "packages": {
+    "aur:ttf-times-new-roman": {
+      "name": "ttf-times-new-roman-2.0-3",
+      "paths": [
+        "/nix/store/ydam1ahw7sc67zi9i2j5hbc665349kq8-ttf-times-new-roman-2.0-3"
+      ],
+      "rev": "c57811f61501bf7a8791f955aa7db5744c1212f9",
+      "inputs": [
+        "git+https://aur.archlinux.org/ttf-times-new-roman.git#commit=c57811f61501bf7a8791f955aa7db5744c1212f9",
+        "maintainer:ttf-times-new-roman=Sherlock-Holo"
+      ]
+    },
+    "bat": {
+      "name": "bat-0.27.0",
+      "paths": [
+        "/nix/store/hc2h87qfh3najzd2a21lrljv96yn8hp2-bat-0.27.0"
+      ]
+    },
+    "brave": {
+      "name": "brave-1.100.62",
+      "paths": [
+        "/nix/store/p2djm2knd0z8yavrp7gj1vmbfdvrvb8q-brave-1.100.62"
+      ]
+    },
+    "cargo": {
+      "name": "cargo-1.99.1",
+      "paths": [
+        "/nix/store/r5l3waivsxg5blb9dbns0r134iiyrf01-cargo-1.99.1"
+      ]
+    },
+    "claude-code": {
+      "name": "claude-code-2.1.346",
+      "paths": [
+        "/nix/store/373jnnh2cccv6indaz29vbm4v18j8nby-claude-code-2.1.346"
+      ]
+    },
+    "docker": {
+      "name": "docker-29.10.1",
+      "paths": [
+        "/nix/store/g4ild7qbjmcy0q4189z60cz678r6ghh5-docker-29.10.1"
+      ]
+    },
+    "ffmpeg": {
+      "name": "ffmpeg-9.0.2",
+      "paths": [
+        "/nix/store/7bkyv5w5fwijn8mgsqdqpmcd88gvr520-ffmpeg-9.0.2-bin"
+      ]
+    },
+    "flatpak": {
+      "name": "flatpak-1.18.6",
+      "paths": [
+        "/nix/store/j7261yz9ygjk1mmiql8zi8ybm3198b1p-flatpak-1.18.6"
+      ]
+    },
+    "git": {
+      "name": "git-2.56.1",
+      "paths": [
+        "/nix/store/j0vn7d8954pp81bykljvav4vnd4mlwfd-git-2.56.1"
+      ]
+    },
+    "htop": {
+      "name": "htop-3.5.3",
+      "paths": [
+        "/nix/store/xgzzzwzrp1s60gfmcs6v8ayyhpc48gcy-htop-3.5.3"
+      ]
+    },
+    "k9s": {
+      "name": "k9s-0.60.0",
+      "paths": [
+        "/nix/store/ydg54b2n8c44pmy76ix21fzv6x7fc8jp-k9s-0.60.0"
+      ]
+    },
+    "kind": {
+      "name": "kind-0.33.0",
+      "paths": [
+        "/nix/store/ih1z38z1f49d6cfnbjni0d28sijxv8ml-kind-0.33.0"
+      ]
+    },
+    "kubectl": {
+      "name": "kubectl-1.37.3",
+      "paths": [
+        "/nix/store/19r0j4578b2rfk6vxdgy0y57fllqgvw4-kubectl-1.37.3"
+      ]
+    },
+    "kubernetes-helm": {
+      "name": "kubernetes-helm-4.3.3",
+      "paths": [
+        "/nix/store/3lrkmbcwzxw8zqi134bv7r9fhfw9dshl-kubernetes-helm-4.3.3"
+      ]
+    },
+    "libcanberra-gtk3": {
+      "name": "libcanberra-0.30",
+      "paths": [
+        "/nix/store/iawpsw11hqg0mq3dq3j91na7vlnk9mzs-libcanberra-0.30"
+      ]
+    },
+    "libhandy": {
+      "name": "libhandy-1.8.3",
+      "paths": [
+        "/nix/store/dx6rz3prmjldh5z7jxyyad8y974z99rp-libhandy-1.8.3"
+      ]
+    },
+    "libreoffice": {
+      "name": "libreoffice-26.8.3.1-wrapped",
+      "paths": [
+        "/nix/store/xd77c10w9nqf9m5jswkfcr0wkw6f2l34-libreoffice-26.8.3.1-wrapped"
+      ]
+    },
+    "neovim": {
+      "name": "neovim-0.12.7",
+      "paths": [
+        "/nix/store/4vpvvdxswxxrkmxzsa474qxbc5fmrdsd-neovim-0.12.7"
+      ]
+    },
+    "nerd-fonts.jetbrains-mono": {
+      "name": "nerd-fonts-jetbrains-mono-3.5.0+2.304",
+      "paths": [
+        "/nix/store/abhjww07jgb2anvswdig23vgsjggslxz-nerd-fonts-jetbrains-mono-3.5.0+2.304"
+      ]
+    },
+    "nextcloud-client": {
+      "name": "nextcloud-client-35.0.5",
+      "paths": [
+        "/nix/store/whhbp0962yfr8207dsh4ncr38552wy2n-nextcloud-client-35.0.5"
+      ]
+    },
+    "oh-my-zsh": {
+      "name": "oh-my-zsh-2026-12-04",
+      "paths": [
+        "/nix/store/p86l0biki49q1yzr6pvxjhj8b26q2cm5-oh-my-zsh-2026-12-04"
+      ]
+    },
+    "ripgrep": {
+      "name": "ripgrep-16.0.0",
+      "paths": [
+        "/nix/store/ma45yy5f1xg19xcxx55z16qlhl180dp3-ripgrep-16.0.0"
+      ]
+    },
+    "rustc": {
+      "name": "rustc-wrapper-1.99.1",
+      "paths": [
+        "/nix/store/y7wpaxmy9k12rn4xk6xqccp04qascnga-rustc-wrapper-1.99.1"
+      ]
+    },
+    "spotify": {
+      "name": "spotify-1.2.95.453.g0eeebbed",
+      "paths": [
+        "/nix/store/0k5g80r2m7abc2qx8528bawzvsg2fh8m-spotify-1.2.95.453.g0eeebbed"
+      ]
+    },
+    "terminator": {
+      "name": "terminator-2.1.6",
+      "paths": [
+        "/nix/store/kp5gapwbl10icm7384h0qg4g51lwcwzk-terminator-2.1.6"
+      ]
+    },
+    "uv": {
+      "name": "uv-0.13.10",
+      "paths": [
+        "/nix/store/bx4rkvpf3g4wcnr9dzk9fkxp9ajw8dv3-uv-0.13.10"
+      ]
+    },
+    "vim": {
+      "name": "vim-9.2.1252",
+      "paths": [
+        "/nix/store/ajrzl5bhzzlaiiwbpqv3wf0wmq7n5vmi-vim-9.2.1252"
+      ]
+    },
+    "vlc": {
+      "name": "vlc-3.0.24",
+      "paths": [
+        "/nix/store/cdgg8i403mmr82rhhbp5p0i75pqigy0b-vlc-3.0.24"
+      ]
+    },
+    "vscode": {
+      "name": "vscode-1.150.0",
+      "paths": [
+        "/nix/store/j9xx37x7x0s34jwh2lfskr51lwndgffq-vscode-1.150.0"
+      ]
+    },
+    "yq": {
+      "name": "yq-3.4.3",
+      "paths": [
+        "/nix/store/1lalbk701cni4ya8ad6xzg1b6fbwz010-python3.14-yq-3.4.3"
+      ]
+    },
+    "zsh": {
+      "name": "zsh-5.9.2",
+      "paths": [
+        "/nix/store/q7vyygxg58qdiz0pz06c93xrfskb32y0-zsh-5.9.2"
+      ]
+    },
+    "zsh-autosuggestions": {
+      "name": "zsh-autosuggestions-0.7.1",
+      "paths": [
+        "/nix/store/n8wqa9v3xd56r27hc8j3kpqgpy01fiph-zsh-autosuggestions-0.7.1"
+      ]
+    },
+    "zsh-completions": {
+      "name": "zsh-completions-0.36.0",
+      "paths": [
+        "/nix/store/f2mdphvmwd3flp2rm2hvn4wjj4f5fyyr-zsh-completions-0.36.0"
+      ]
+    },
+    "zsh-powerlevel10k": {
+      "name": "powerlevel10k-1.21.0",
+      "paths": [
+        "/nix/store/k37vzf57fvzsg6dqy231zbndrkhwcmpj-powerlevel10k-1.21.0"
+      ]
+    },
+    "zsh-syntax-highlighting": {
+      "name": "zsh-syntax-highlighting-0.8.0",
+      "paths": [
+        "/nix/store/5jxgqz8sbyv1kb8i28kfs5pnkbn2szcz-zsh-syntax-highlighting-0.8.0"
+      ]
+    }
+  },
+  "flathub": {
+    "com.stremio.Stremio": {
+      "origin": "flathub",
+      "ref": "app/com.stremio.Stremio/x86_64/stable",
+      "commit": "b6b9380fff402eeb7d2fa176cc950d3c37065097539e641f5f3c4faf6d796dd8",
+      "runtime": {
+        "ref": "runtime/org.gnome.Platform/x86_64/50",
+        "commit": "c82961acd1b26075a73bb98ccffcbee2f6d7ce52bbd0888bdf616b0b073e06a0"
+      },
+      "extensions": [
+        {
+          "ref": "runtime/org.gnome.Platform.Locale/x86_64/50",
+          "commit": "30c3d6f059c1ad3bfce2c47b7fc18df99b626faa9a3350a9ff152e168eee7ca3"
+        },
+        {
+          "ref": "runtime/org.freedesktop.Platform.GL.default/x86_64/25.08",
+          "commit": "fdb54f2fff4d67211d7cc02fb67e6c9c0279dddb4927d49593279e0d2e752f82"
+        },
+        {
+          "ref": "runtime/org.freedesktop.Platform.VAAPI.Intel/x86_64/25.08",
+          "commit": "081a9e5908f90c1e9d3fdf27dd99b9310ccbe8e3f54c57a815080e25ca3cae89"
+        },
+        {
+          "ref": "runtime/org.freedesktop.Platform.codecs-extra/x86_64/25.08-extra",
+          "commit": "a46f83122ab8f3e36018b9ccac5dae47b1f2c97a4cda637142d89c311ea8aee6"
+        },
+        {
+          "ref": "runtime/org.freedesktop.Platform.GL.default/x86_64/25.08-extra",
+          "commit": "0ac9ce0d3eec050c80e763e64b40d6efd80b2402322bbe74eee8ac2fe74973ee"
+        }
+      ]
+    }
+  },
+  "downloads": {
+    "aur:ttf-times-new-roman": [
+      {
+        "url": "git+https://aur.archlinux.org/ttf-times-new-roman.git#commit=c57811f61501bf7a8791f955aa7db5744c1212f9",
+        "sha256": "de1b1de3ba554726ef82522535f7e8828b5fe16c108e4c5f3540b4d2f84b6d93"
+      },
+      {
+        "url": "http://downloads.sourceforge.net/corefonts/times32.exe",
+        "sha256": "db56595ec6ef5d3de5c24994f001f03b2a13e37cee27bc25c58f6f43e8f807ab"
+      }
+    ]
+  }
+}

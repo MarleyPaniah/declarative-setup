@@ -1,0 +1,6 @@
+# This computer's own files, written by nami: not for the repo.
+/age.key
+/secrets.env
+/secrets.fish
+/env.sh
+/shell.*
