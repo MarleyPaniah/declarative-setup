@@ -132,6 +132,12 @@
         "/nix/store/whhbp0962yfr8207dsh4ncr38552wy2n-nextcloud-client-35.0.5"
       ]
     },
+    "nmap": {
+      "name": "nmap-7.993",
+      "paths": [
+        "/nix/store/6fif1gffgpk2c0kj3ayqps06rx34cd0v-nmap-7.993"
+      ]
+    },
     "oh-my-zsh": {
       "name": "oh-my-zsh-2026-12-04",
       "paths": [

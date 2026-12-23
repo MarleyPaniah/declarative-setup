@@ -5,6 +5,7 @@ packages:
   - flatpak
   - aur:ttf-times-new-roman
   - git
+  - nmap
   - uv
   - docker
   - kind
