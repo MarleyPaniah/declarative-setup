@@ -126,6 +126,12 @@
         "/nix/store/abhjww07jgb2anvswdig23vgsjggslxz-nerd-fonts-jetbrains-mono-3.5.0+2.304"
       ]
     },
+    "net-tools": {
+      "name": "net-tools-2.10",
+      "paths": [
+        "/nix/store/aykl5cmnijax3pxdb5cxgjv4gn3iqk6a-net-tools-2.10"
+      ]
+    },
     "nextcloud-client": {
       "name": "nextcloud-client-35.0.5",
       "paths": [
