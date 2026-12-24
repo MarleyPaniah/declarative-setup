@@ -7,5 +7,6 @@
   "BraveTalkDisabled": true,
   "DnsOverHttpsMode": "automatic",
   "TorDisabled": true,
-  "MetricsReportingEnabled": false
+  "MetricsReportingEnabled": false,
+  "BuiltInDnsClientEnabled": false
 }

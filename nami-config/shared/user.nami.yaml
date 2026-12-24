@@ -6,6 +6,7 @@ packages:
   - aur:ttf-times-new-roman
   - git
   - nmap
+  - net-tools
   - uv
   - docker
   - kind
