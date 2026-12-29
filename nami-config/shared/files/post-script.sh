@@ -20,6 +20,18 @@ die()  { printf '%s  x %s%s\n' "${RED}" "$*" "${RESET}" >&2; exit 1; }
 
 # ----------------------------------------------------------------- tasks ----
 
+install_vscode_extensions() {
+  step "Installing vscode extensions"
+  if ! command -v code; then
+    die "vscode (code) is not installed or was not found"
+  fi
+  
+  yq -r '.extensions[]' "$(dirname "$0")/extensions.yaml" |
+  while read -r extension; do
+      code --install-extension "$extension"
+  done
+}
+
 set_default_browser() {
   step "Setting Brave as default browser"
   xdg-settings set default-web-browser "${DEFAULT_BROWSER}"
