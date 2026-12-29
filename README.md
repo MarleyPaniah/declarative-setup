@@ -22,6 +22,8 @@ Install [nami](https://namios.dev/):
 curl -fsSL https://namios.dev/install | sh
 ```
 
+> Installed version: 0.47.0, which was using YAML.
+
 Link the nami configurations to the local machine:
 
 ```shell
@@ -32,10 +34,8 @@ sudo ln -sfn $(pwd)/nami-config/shared/system.nami.yaml /etc/nami/system.nami.ya
 
 ## Synchronization
 
-Install the VSCode extensions:
-
 ```shell
-./shared/files/vscode/install-extensions.sh
+./nami-config/shared/files/pre-script.sh
 ```
 
 To synchronize my declarative setup and my local machine:

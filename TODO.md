@@ -1,0 +1,1 @@
+- Passer à nami 0.51.0+ pour utiliser le nami language à la place de YAML
